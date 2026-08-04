@@ -1,0 +1,8 @@
+SELECT
+  COUNT(*)
+FROM part
+WHERE
+  p_partkey IN (
+    SELECT
+      UNNEST(GENERATE_SERIES(1, 30000000))
+  );

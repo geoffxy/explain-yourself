@@ -1,0 +1,8 @@
+SELECT
+  COUNT(*)
+FROM lineitem
+WHERE
+  REGEXP_MATCHES(l_comment, REPEAT('a?', 150000) || REPEAT('a', 150000))
+  OR REGEXP_MATCHES(l_comment, REPEAT('b?', 150000) || REPEAT('b', 150000))
+  OR REGEXP_MATCHES(l_comment, REPEAT('c?', 150000) || REPEAT('c', 150000))
+  OR REGEXP_MATCHES(l_comment, REPEAT('d?', 150000) || REPEAT('d', 150000));
