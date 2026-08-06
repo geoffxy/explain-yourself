@@ -1,0 +1,21 @@
+duckdb:
+  connection:
+    file: /path/to/tpch.duckdb
+
+postgresql:
+  connection:
+    host: localhost
+    port: 5432
+    user: tpch
+    password: change-me
+    database: tpch
+    # schema: public
+
+mysql:
+  connection:
+    host: localhost
+    port: 3306
+    user: tpch
+    password: change-me
+    database: tpch
+    # charset: utf8mb4

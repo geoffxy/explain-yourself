@@ -2,4 +2,5 @@
 
 **Geoffrey X. Yu, Ryan Marcus, Tim Kraska**
 
-This repository contains the queries accompanying our paper.
+This repository contains the found queries and query planning pathology
+families accompanying our paper.
